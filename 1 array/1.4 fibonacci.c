@@ -1,7 +1,6 @@
 // Generate n number of terms of Fibonacci series
 #include <stdio.h>
-#include <conio.h>
-void main()
+int main()
 {
   int a[100],i,n;
 printf("Input total no. of terms");
@@ -13,5 +12,5 @@ for(i=2;i<n;i++)
 printf("Terms of Fibonacci series: \n");
 for(i=0;i<n;i++)
   printf("%d",a[i]);
-getch();
+return 0;
 }
