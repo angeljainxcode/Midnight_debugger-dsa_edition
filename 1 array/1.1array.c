@@ -11,7 +11,7 @@ for(i=0;i<n;++i)
 printf("Input the elements");
 scanf("%d",&a[i]);
 }
-scanf("elements are:\n");
+printf("elements are:\n");
 for(i=0;i<n;i++)
   printf("%d\n",a[i]);
 }
