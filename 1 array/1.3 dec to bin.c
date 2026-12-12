@@ -5,7 +5,7 @@ void main()
 {
   int d,b[20],i,j;
 printf("Input the Decimal Number:");
-scanf("%d",d);
+scanf("%d",&d);
 i=0;
 while(d>0)
 {
