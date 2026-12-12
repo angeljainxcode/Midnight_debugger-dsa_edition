@@ -1,7 +1,6 @@
 //convert decimal number to binary equivalent
 #include <stdio.h>
-#include <conio.h>
-void main()
+int main()
 {
   int d,b[20],i,j;
 printf("Input the Decimal Number:");
@@ -16,5 +15,5 @@ i++;
 printf("Binary Equivalent:");
 for(j=i-1;j>=0;--j)
   printf("%d",b[j]);
-getch();
+return 0;
 }
