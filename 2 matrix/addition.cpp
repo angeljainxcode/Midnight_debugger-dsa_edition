@@ -10,4 +10,18 @@ for(i=0;i<2;i++)
 }}
 cout<<"Enter the elements in B matrix: ";
 for(i=0;i<2;i++)
+{for(j=0;j<2;j++)
+{ cin>>b[i][j];
+}}
+for(i=0;i<2;i++)
+{ for(j=0;j<2;j++)
+{ c[i][j]=a[i][j]+b[i][j];
+}}
+cout<<"Matrix multiplication: ";
+for(i=0;i<2;i++)
+{ for(j=0;j<2;j++)
+  cout<<c[i][j]<<endl;
+}
+return 0;
+}
   
